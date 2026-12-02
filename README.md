@@ -8,6 +8,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0125-valid-palindrome) |
 ## Array
 |  |
@@ -31,4 +32,12 @@
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/3658-gcd-of-odd-and-even-sums) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
