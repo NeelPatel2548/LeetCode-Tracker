@@ -13,6 +13,7 @@
 ## Array
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
 | [0739-daily-temperatures](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0739-daily-temperatures) |
 ## Hash Table
@@ -28,6 +29,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0009-palindrome-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
 |  |
@@ -37,6 +39,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
