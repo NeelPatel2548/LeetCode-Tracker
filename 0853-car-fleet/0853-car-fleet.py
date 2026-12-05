@@ -1,12 +1,15 @@
 class Solution:
     def carFleet(self, target: int, position: List[int], speed: List[int]) -> int:
-        fleets = 0
-        lead_time = 0.0
+        cars = sorted(zip(position, speed), reverse=True)
 
-        for p, s in sorted(zip(position, speed), reverse=True):
-            t = (target - p) / s
-            if t > lead_time:
+        fleets = 0
+        prev_time = 0
+
+        for p, s in cars:
+            time = (target - p) / s
+
+            if time > prev_time:
                 fleets += 1
-                lead_time = t
+                prev_time = time
 
         return fleets
