@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0004-median-of-two-sorted-arrays) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
 | [0739-daily-temperatures](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0739-daily-temperatures) |
@@ -60,4 +61,12 @@
 | ------- |
 | [0739-daily-temperatures](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0853-car-fleet) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
