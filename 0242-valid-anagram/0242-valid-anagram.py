@@ -1,16 +1,10 @@
 class Solution:
-    def isAnagram(self, s: str, t: str) -> bool:
-        if len(s) != len(t):
+    def isAnagram(self, s, t):
+        if len(s) != len(t):          # different lengths can never match
             return False
-
-        count = {}
-
-        for ch in s:
-            count[ch] = count.get(ch, 0) + 1
-
-        for ch in t:
-            if ch not in count or count[ch] == 0:
-                return False
-            count[ch] -= 1
-
-        return True
+        di = {}
+        for a, b in zip(s, t):
+            di[a] = di.get(a, 0) + 1  # letter from s
+            di[b] = di.get(b, 0) - 1  # letter from t
+        return all(v == 0 for v in di.values())
+        
