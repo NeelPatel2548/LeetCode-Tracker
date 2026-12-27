@@ -41,6 +41,7 @@
 | [0009-palindrome-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0009-palindrome-number) |
 | [0060-permutation-sequence](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0060-permutation-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0507-perfect-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0507-perfect-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
 |  |
