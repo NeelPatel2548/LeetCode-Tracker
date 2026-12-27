@@ -19,6 +19,7 @@
 | [0001-two-sum](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0004-median-of-two-sorted-arrays) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
 | [0739-daily-temperatures](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0853-car-fleet) |
@@ -41,11 +42,13 @@
 | [0009-palindrome-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0009-palindrome-number) |
 | [0060-permutation-sequence](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0060-permutation-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0507-perfect-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Stack
 |  |
@@ -99,4 +102,20 @@
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1757-recyclable-and-low-fat-products) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
