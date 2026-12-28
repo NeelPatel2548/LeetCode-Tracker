@@ -23,6 +23,7 @@
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
 | [0739-daily-temperatures](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0853-car-fleet) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0242-valid-anagram) |
 | [0853-car-fleet](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0853-car-fleet) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Math
 |  |
 | ------- |
@@ -79,6 +81,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0004-median-of-two-sorted-arrays) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -122,4 +125,16 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
+## Greedy
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Sliding Window
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
 <!---LeetCode Topics End-->
