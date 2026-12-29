@@ -13,6 +13,7 @@
 | [0125-valid-palindrome](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
 | ------- |
@@ -46,6 +47,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0507-perfect-number) |
+| [1903-largest-odd-number-in-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1903-largest-odd-number-in-string) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
 |  |
@@ -133,6 +135,7 @@
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1903-largest-odd-number-in-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1903-largest-odd-number-in-string) |
 ## Sliding Window
 |  |
 | ------- |
