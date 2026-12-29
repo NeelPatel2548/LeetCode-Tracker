@@ -9,6 +9,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0242-valid-anagram) |
@@ -19,6 +20,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0014-longest-common-prefix) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
@@ -144,4 +146,8 @@
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
