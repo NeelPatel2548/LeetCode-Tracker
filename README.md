@@ -15,6 +15,7 @@
 | [0205-isomorphic-strings](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0344-reverse-string) |
+| [0796-rotate-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
@@ -153,4 +154,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
