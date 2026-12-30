@@ -16,3 +16,19 @@ class Solution(object):
                 left = right
         
         return res 
+
+
+# -------- less variable same time ----------
+# class Solution:
+#     def findMaxConsecutiveOnes(self, nums):
+#         cnt = 0
+#         maxx = 0
+
+#         for num in nums:
+#             if num == 1:
+#                 cnt += 1
+#             else:
+#                 maxx = max(maxx, cnt)
+#                 cnt = 0
+
+#         return max(maxx, cnt)
