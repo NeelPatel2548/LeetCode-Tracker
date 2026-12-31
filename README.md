@@ -32,6 +32,7 @@
 | [0189-rotate-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0485-max-consecutive-ones) |
 | [0739-daily-temperatures](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0739-daily-temperatures) |
@@ -45,12 +46,14 @@
 | [0205-isomorphic-strings](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0451-sort-characters-by-frequency) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0451-sort-characters-by-frequency) |
 | [0853-car-fleet](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0853-car-fleet) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -63,6 +66,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1903-largest-odd-number-in-string) |
@@ -101,6 +105,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0004-median-of-two-sorted-arrays) |
+| [0268-missing-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0268-missing-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Divide and Conquer
 |  |
@@ -192,4 +197,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0509-fibonacci-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
