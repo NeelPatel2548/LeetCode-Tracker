@@ -6,6 +6,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -29,6 +30,7 @@
 | [0189-rotate-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0485-max-consecutive-ones) |
 | [0739-daily-temperatures](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0853-car-fleet) |
