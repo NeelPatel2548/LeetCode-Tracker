@@ -4,6 +4,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0283-move-zeroes) |
@@ -26,6 +27,7 @@
 | [0001-two-sum](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
