@@ -1,18 +1,21 @@
-class Solution(object):
+class Solution:
     def maxProduct(self, nums):
+        n = len(nums)
+        prefix = 1
+        suffix = 1
+        ans = nums[0]
 
-        max_product = nums[0]
-        min_product = nums[0]
-        result = nums[0]
+        for i in range(0, n):
 
-        for i in range(1, len(nums)):
+            if prefix == 0:
+                prefix = 1
 
-            if nums[i] < 0:
-                max_product, min_product = min_product, max_product
+            if suffix == 0:
+                suffix = 1
 
-            max_product = max(nums[i], max_product * nums[i])
-            min_product = min(nums[i], min_product * nums[i])
+            prefix = prefix * nums[i]
+            suffix = suffix * nums[n-1-i]
 
-            result = max(result, max_product)
+            ans = max(ans, prefix, suffix)
 
-        return result
+        return ans
