@@ -29,6 +29,7 @@
 | [0014-longest-common-prefix](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0204-count-primes) |
@@ -201,6 +202,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/NeelPatel2548/LeetCode-Tracker/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
